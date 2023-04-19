@@ -4,7 +4,7 @@
 
 # Welcome to the Pint wiki! 
 1. [What is pint?](#What-is-Pint?)
-2. [Formal background of pint](#Formal-background-of-pint) 
+2. [Formal background of pint](#Formal-background-of-Pint) 
 3. [Technologies](#technologies)
 
 
@@ -12,7 +12,7 @@
 Pint is our self-made language, which uses emojis as keywords, and is meant to be simple and readable. It's a part of university project, but we cant't wait to see it evolve in future!
 
 
-# Formal background of pint
+# Formal background of Pint
 ## Tokens
 [List of tokens](https://github.com/arekpaterak/pint/blob/main/bare_tokens.txt)
 ```
@@ -27,7 +27,6 @@ Although this space is empty at the moment, once final grammar arise, it will be
 Current version of grammar can be found in the root repository directory.
 ```
 
-## 
 
 # Technologies
 Pint will be transpiled into Python script. Our parsing toolkit of choice is [Lark](https://github.com/lark-parser/lark).
