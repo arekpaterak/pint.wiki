@@ -1,7 +1,10 @@
-# Welcome to the Pint wiki!
 
+<p align="center">
+    <img src="https://th.bing.com/th/id/OIG.7v6fktCCvjGK96MYOI6Z?pid=ImgGn" width="300" height="300" style="display: block; margin: 0 auto" /> 
+
+# Welcome to the Pint wiki! 
 1. [What is pint?](#What-is-Pint?)
-2. [Formal background of pint](#Formal-background-of-pint)
+2. [Formal background of pint](#Formal-background-of-pint) 
 3. [Technologies](#technologies)
 
 
@@ -27,4 +30,4 @@ Current version of grammar can be found in the root repository directory.
 ## 
 
 # Technologies
-The idea of Pint is that it will be transpiled into Python script. Our parsing toolkit of choice is [Lark](https://github.com/lark-parser/lark).
+Pint will be transpiled into Python script. Our parsing toolkit of choice is [Lark](https://github.com/lark-parser/lark).
