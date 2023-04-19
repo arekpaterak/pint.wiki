@@ -9,7 +9,10 @@
 
 
 # What is Pint?
-Pint is our self-made language, which uses emojis as keywords, and is meant to be simple and readable. It's a part of university project, but we cant't wait to see it evolve in future!
+Pint is our self-made language, which uses emojis as keywords, and is meant to be simple and readable. 
+
+It's a part of university project, but we cant't wait to see it evolve in future!
+🍻 
 
 
 # Formal background of Pint
