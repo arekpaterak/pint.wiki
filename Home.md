@@ -32,4 +32,4 @@ Current version of grammar can be found in the root repository directory.
 
 
 # Technologies
-Pint will be transpiled into Python script. Our parsing toolkit of choice is [Lark](https://github.com/lark-parser/lark).
+Pint will be transpiled into Python script. Our parsing toolkit of choice is [PLY](https://github.com/dabeaz/ply).
