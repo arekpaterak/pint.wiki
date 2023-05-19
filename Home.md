@@ -178,9 +178,6 @@ simple_parameter : type IDENTIFIER
 
 default_parameter : type IDENTIFIER ASSIGN expression
 
-#     class_definition : CLASS IDENTIFIER LBRACE NEWLINE class_body RBRACE NEWLINE
-#                      | CLASS IDENTIFIER INHERITS IDENTIFIER LBRACE NEWLINE class_body RBRACE NEWLINE
-#     
 class_definition : class_naming LBRACE NEWLINE class_body RBRACE NEWLINE
                  | class_naming INHERITS IDENTIFIER LBRACE NEWLINE class_body RBRACE NEWLINE
 
