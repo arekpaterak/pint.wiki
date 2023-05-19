@@ -26,7 +26,6 @@ Current version of tokens list can be found in the root repository directory.
 ## Grammar
 [Grammar](https://github.com/arekpaterak/pint/blob/main/ebnf_grammar.txt) is written in [EBNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form).
 ```
-
 program : nonexecutables imports nonexecutables definitions_and_statements nonexecutables
 
 newlines : newlines NEWLINE
@@ -179,8 +178,13 @@ simple_parameter : type IDENTIFIER
 
 default_parameter : type IDENTIFIER ASSIGN expression
 
-class_definition : CLASS IDENTIFIER LBRACE NEWLINE class_body RBRACE NEWLINE
-                 | CLASS IDENTIFIER INHERITS IDENTIFIER LBRACE NEWLINE class_body RBRACE NEWLINE
+#     class_definition : CLASS IDENTIFIER LBRACE NEWLINE class_body RBRACE NEWLINE
+#                      | CLASS IDENTIFIER INHERITS IDENTIFIER LBRACE NEWLINE class_body RBRACE NEWLINE
+#     
+class_definition : class_naming LBRACE NEWLINE class_body RBRACE NEWLINE
+                 | class_naming INHERITS IDENTIFIER LBRACE NEWLINE class_body RBRACE NEWLINE
+
+class_naming : CLASS IDENTIFIER
 
 class_body : nonexecutables fields_declarations nonexecutables constructor_definition nonexecutables methods_definitions nonexecutables
 
@@ -239,6 +243,7 @@ call : compound_identifier LPAREN arguments RPAREN
      | SET LPAREN arguments RPAREN
      | TUPLE LPAREN arguments RPAREN
      | DICT LPAREN items RPAREN
+     | PRINT LPAREN arguments RPAREN
 
 items : items COMMA item
       | item
@@ -267,7 +272,6 @@ literal : INT
 identifier_expression : compound_identifier
 
 subscript_expression : expression LBRACKET expression RBRACKET
-
 ```
 
 
