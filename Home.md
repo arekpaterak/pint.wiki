@@ -17,11 +17,7 @@ It's a part of university project, but we cant't wait to see it evolve in future
 
 # Formal background of Pint
 ## Tokens
-[List of tokens](https://github.com/arekpaterak/pint/blob/main/bare_tokens.txt)
-```
-Although this space is empty at the moment, once final tokens list arise, it will be updated.
-Current version of tokens list can be found in the root repository directory.
-```
+[List of tokens](Tokens) in PLY format.
 
 ## Grammar
 [Grammar](Grammar) is written in [EBNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form).
