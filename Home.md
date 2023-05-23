@@ -17,7 +17,7 @@ It's a part of university project, but we cant't wait to see it evolve in future
 🍻 
 
 # Examples
-```
+``` pint
 💬 An infinite loop
 
 🔁 {
